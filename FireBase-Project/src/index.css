@@ -1,0 +1,29 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(24, 24, 24);
+    overflow-x: hidden;
+}
+td , th{
+    border: 1px solid rgb(247, 221, 106);
+    padding:  15px 45px 15px 45px;
+}
+td{
+    color: wheat;
+    font-size: smaller;
+}
+th{
+    color: azure;
+    color: rgb(143, 59, 4);
+}
+.ogg{
+    cursor: pointer;
+}
+tr:hover{
+    background-color: black;
+}
+td:hover{
+    color: rgb(226, 173, 74);
+}

@@ -1,0 +1,63 @@
+.mainLogin{
+    background-color: aquamarine;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    backdrop-filter: blur(8px);
+    border-radius: 17px;
+    width: 30%;
+    height: 70vh;
+    color: white;
+    padding: 40px;
+    border: 1px solid white;
+}
+.heading{
+    font-size: xx-large;
+}.para1{
+    font-size: smaller;
+    color: rgb(240, 240, 240);
+    font-weight:400;
+    margin-top: 7px;
+}
+.inpStyle{
+    width: 100%;
+    border: 1.5px solid rgb(168, 168, 168);
+    margin-top: 12px;
+    border-radius: 7px;
+    padding: 9.5px 8px 9.5px 14px;
+    outline: none;
+}
+.inp{
+    margin-top: 30px;
+    margin-bottom: 10px
+}
+.checkbox{
+    accent-color: rgb(21, 146, 115);
+    margin-right: 5px;
+}
+
+   .btn {
+    background: linear-gradient(135deg, #063B4A, #126072, #A96F79);
+    color: #fff;
+    border: 1px solid rgba(9, 124, 115, 0.35);
+    box-shadow: 0 4px 15px rgba(5, 45, 55, 0.4);
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 30px;
+  }
+  .btn:hover {
+    background: linear-gradient(135deg, #0A5364, #1A7180, #B87B83);
+  }
+  
+  
+.info{
+    text-align: center;
+    margin-top: 10px;
+    font-size: smaller;
+}
